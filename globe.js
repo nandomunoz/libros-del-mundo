@@ -161,7 +161,7 @@ function createGlobe(svg, opts) {
     }
     svg.classList.add('ready');
     if (reduce) draw(); else requestAnimationFrame(frame);
-  });
+  }).catch((e) => console.error(e));
 
   draw();
   return { focus };

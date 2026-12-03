@@ -13,7 +13,10 @@ let current = null;
 let globe = null;
 const byIso = new Map();
 
-try { read = new Set(JSON.parse(localStorage.getItem(KEY) || '[]')); } catch (e) { /* sin almacenamiento */ }
+try {
+  const saved = JSON.parse(localStorage.getItem(KEY) || '[]');
+  if (Array.isArray(saved)) read = new Set(saved.filter((x) => typeof x === 'string'));
+} catch (e) { /* sin almacenamiento */ }
 const saveRead = () => { try { localStorage.setItem(KEY, JSON.stringify([...read])); } catch (e) { /* ignorar */ } };
 
 function parse(md) {
