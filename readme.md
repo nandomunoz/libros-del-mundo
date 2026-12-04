@@ -292,7 +292,7 @@ Este proyecto no es solo una lista de libros: es un esfuerzo por visibilizar las
 
 ## 📝 **Licencia**
 
-El contenido de este repositorio se distribuye bajo la licencia **MIT**, lo que significa que puedes usarlo, adaptarlo y compartirlo libremente. ¡Sólo pedimos que sigas construyendo este mapa literario con el espíritu de la colaboración!
+El contenido de este repositorio se distribuye bajo la licencia **[MIT](LICENSE)**, lo que significa que puedes usarlo, adaptarlo y compartirlo libremente. ¡Sólo pedimos que sigas construyendo este mapa literario con el espíritu de la colaboración!
 
 
 
